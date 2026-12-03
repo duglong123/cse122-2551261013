@@ -12,7 +12,9 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: vr(--default-font-family, ui-sans-serif, system-ui,
+      sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+      "Noto Color Emoji"), Georgia, "Times New Roman", serif;
   color: #222222;
 }
 
