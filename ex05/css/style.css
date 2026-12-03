@@ -1,0 +1,74 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 28px 16px;
+  background-color: #ffffff;
+  font-family: vr(--default-font-family, ui-sans-serif, system-ui,
+      sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+      "Noto Color Emoji"), Georgia, "Times New Roman", serif;
+  color: #111111;
+}
+
+.trang-gioi-thieu {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+h1 {
+  color: #C2185B;
+  font-size: 26px;
+  text-align: center;
+  margin: 0 0 22px;
+}
+
+.bo-cuc-2-cot {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.anh-hoa {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.nhan-muc {
+  display: inline-block;
+  background-color: #FFC0CB;
+  color: #000000;
+  font-weight: 700;
+  font-size: 16px;
+  padding: 4px 10px;
+  margin: 0 0 10px;
+}
+
+.ds-vuong,
+.ds-tron {
+  margin: 0 0 18px;
+  padding-left: 22px;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.ds-vuong {
+  list-style-type: square;
+}
+
+.ds-tron {
+  list-style-type: circle;
+}
+
+.ban-quyen {
+  margin: 18px 0 0;
+  color: #0000EE;
+  text-decoration: underline;
+  text-align: center;
+  font-size: 14px;
+}
