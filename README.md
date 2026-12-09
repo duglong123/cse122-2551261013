@@ -1,0 +1,68 @@
+# CSE122 — Bài tập thực hành HTML5 & CSS
+
+Repository lưu trữ các bài tập thực hành môn **CSE122** (Chương 1: HTML5 cơ bản, thẻ ngữ nghĩa và định dạng CSS thuần).
+
+- **Mã sinh viên:** `2551261013`
+- **Công nghệ:** HTML5, CSS3 thuần (không sử dụng thư viện hay framework ngoài)
+
+## Danh sách bài tập
+
+| Thư mục | Chủ đề | Kỹ thuật trọng tâm | Hình ảnh |
+| --- | --- | --- | --- |
+| [ex01](ex01/index.html) | Bài thơ “Bốn mùa” | Định dạng văn bản, màu nền/chữ, đường kẻ `<hr>` | — |
+| [ex02](ex02/index.html) | “Bất đáo Trường Thành phi hảo hán” | Nền chuyển sắc (`linear-gradient`), ảnh nổi `float: right` kèm clearfix | `images/greatwall.jpg` |
+| [ex03](ex03/index.html) | Vịnh Hạ Long – Kỳ quan thiên nhiên thế giới | Nền chuyển sắc biển, hộp Sapo, chữ cái đầu rơi (`::first-letter`), ảnh `float: right` | `images/vinh-ha-long.jpg` |
+| [ex04](ex04/index.html) | Đà Nẵng – Thành phố đáng sống | Tiêu đề 2 dòng (`<h1>` + `<span>`), banner `object-fit: cover`, Drop Cap đỏ, thanh tiêu đề phụ căn phải | `images/da-nang.jpg` |
+| [ex05](ex05/index.html) | Công ty Hoa tươi Nhân Ái | Bố cục 2 cột CSS Grid (`220px 1fr`), danh sách `<ul>` kiểu `square` và `circle` | `images/Rose.gif` |
+| [ex06](ex06/index.html) | Bảng danh sách “Các món ngon Hà Nội” | Bảng ngữ nghĩa (`<table>`, `<thead>`, `<tbody>`), `border-collapse`, tô màu dòng xen kẽ (`:nth-child(even)`) | `images/Bat.gif` |
+| [ex07](ex07/index.html) | Chương trình khuyến mãi dầu gội Double Rich | Dải tiêu đề kép (`<header>` + `.dai-phu`), CSS Grid 2 cột có vạch phân cách dọc (`1fr 1px 1fr`), ảnh nổi góc phải | `images/DoubleRich.jpg` |
+
+## Cấu trúc thư mục
+
+```text
+cse122-2551261013/
+├── README.md
+├── ex01/
+│   ├── index.html
+│   └── css/style.css
+├── ex02/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/greatwall.jpg
+├── ex03/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/vinh-ha-long.jpg
+├── ex04/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/da-nang.jpg
+├── ex05/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/Rose.gif
+├── ex06/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/Bat.gif
+└── ex07/
+    ├── index.html
+    ├── css/style.css
+    └── images/DoubleRich.jpg
+```
+
+## Cách xem bài làm
+
+Các bài tập đều dùng HTML/CSS tĩnh với đường dẫn tương đối, không cần cài đặt thư viện hay bước build:
+
+1. Clone repository về máy:
+   ```bash
+   git clone https://github.com/duglong123/cse122-2551261013.git
+   ```
+2. Mở trực tiếp tệp `exNN/index.html` (ví dụ `ex01/index.html` … `ex07/index.html`) bằng trình duyệt web, hoặc chạy bằng tiện ích **Live Server** trong trình soạn thảo.
+
+## Quy chuẩn tổ chức bài làm
+
+- Mỗi bài nằm trong một thư mục `exNN` riêng biệt (`ex01`–`ex07`).
+- Toàn bộ CSS tách riêng tại `css/style.css` và liên kết bằng `<link rel="stylesheet" href="css/style.css">`.
+- Mọi tài nguyên ảnh đặt trong `images/` và tham chiếu bằng đường dẫn tương đối.

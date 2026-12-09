@@ -1,0 +1,106 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 28px 16px;
+  min-height: 100vh;
+  background-color: #F3F3F3;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #111111;
+}
+
+.khung-km {
+  width: 100%;
+  max-width: 860px;
+  margin: 0 auto;
+  background-color: #FFFFFF;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+header {
+  background-color: #C8102E;
+  color: #FFFFFF;
+  padding: 14px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.dai-phu {
+  background-color: #FBE3E8;
+  color: #C8102E;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 7px;
+  text-align: center;
+}
+
+.than-km {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  column-gap: 24px;
+  row-gap: 20px;
+  padding: 24px 28px 28px;
+}
+
+/* Match Docs/ex07.pdf page 1 preview: row 1 (blank | divider | products+image), row 2 (claim on left) */
+.cot-trai {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+.cot-trai::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+.anh-sp {
+  float: right;
+  width: 165px;
+  max-width: 46%;
+  height: auto;
+  margin: 0 0 10px 14px;
+  display: block;
+}
+
+.vach-ngan {
+  grid-column: 2;
+  grid-row: 1;
+  background-color: #E5E5E5;
+}
+
+.cot-phai {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.muc-km {
+  margin: 0 0 6px;
+  color: #C8102E;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.than-km ul {
+  margin: 0 0 14px;
+  padding-left: 18px;
+  font-size: 13.5px;
+  line-height: 1.6;
+}
+
+.than-km ul:last-child {
+  margin-bottom: 0;
+}
+
+.than-km li + li {
+  margin-top: 4px;
+}
