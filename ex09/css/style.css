@@ -1,0 +1,141 @@
+:root {
+  --mau-chinh: #1565C0;
+  --mau-dam: #0d3f7a;
+  --mau-trang: #FFFFFF;
+  --mau-vien-nhat: #e3ebf5;
+  --mau-chu: #222222;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  min-height: 100vh;
+  background-color: #EEF2F7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--mau-chu);
+}
+
+.the-cv {
+  width: 100%;
+  max-width: 860px;
+  background-color: var(--mau-trang);
+  border-radius: 12px;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  overflow: hidden;
+  box-shadow: 0 12px 32px rgba(13, 63, 122, 0.14);
+}
+
+.cot-trai {
+  background: linear-gradient(180deg, var(--mau-chinh), var(--mau-dam));
+  color: var(--mau-trang);
+  padding: 32px 24px;
+  text-align: center;
+}
+
+.avatar {
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 18px;
+  background-color: var(--mau-trang);
+  color: var(--mau-chinh);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 38px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.cot-trai h1 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.chuc-danh {
+  margin: 0 0 24px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.lien-he {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  font-size: 13px;
+  line-height: 2.1;
+}
+
+.lien-he a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.lien-he a:hover {
+  text-decoration: underline;
+}
+
+.bieu-tuong {
+  display: inline-block;
+  width: 18px;
+  margin-right: 6px;
+  text-align: center;
+}
+
+.cot-phai {
+  padding: 28px 32px;
+}
+
+.muc-cv + .muc-cv {
+  margin-top: 20px;
+}
+
+.cot-phai h3 {
+  margin: 0 0 12px;
+  padding-bottom: 6px;
+  color: var(--mau-chinh);
+  font-size: 15px;
+  font-weight: 700;
+  border-bottom: 2px solid var(--mau-vien-nhat);
+}
+
+.cot-phai p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.65;
+}
+
+.ds-ky-nang {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ds-ky-nang li {
+  padding: 5px 14px;
+  background-color: var(--mau-vien-nhat);
+  color: var(--mau-chinh);
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.lien-ket a {
+  color: var(--mau-chinh);
+  text-decoration: underline;
+}
