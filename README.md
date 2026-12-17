@@ -18,6 +18,7 @@ Repository lưu trữ các bài tập thực hành môn **CSE122** (Chương 1: 
 | [ex07](ex07/index.html) | Chương trình khuyến mãi dầu gội Double Rich | Dải tiêu đề kép (`<header>` + `.dai-phu`), CSS Grid 2 cột có vạch phân cách dọc (`1fr 1px 1fr`), ảnh nổi góc phải | `images/DoubleRich.jpg` |
 | [ex08](ex08/index.html) | Cổng thông tin chuyên mục “Ai? Cái gì? Ở đâu?” | Bố cục Sidebar Menu + Nội dung chính (`210px 1fr`), liên kết neo nội bộ (`#tinh-yeu`, `#top`), `scroll-behavior: smooth`, lưới bài viết kèm ảnh | 7 ảnh trong `images/` |
 | [ex09](ex09/index.html) | Trang Hồ sơ cá nhân trực tuyến (CV Online) | Thẻ CV 2 cột (`280px 1fr`), Avatar chữ tròn Flexbox (`border-radius: 50%`), thẻ kỹ năng dạng viên thuốc (`border-radius: 999px`) | — |
+| [ex10](ex10/index.html) | Trang Biểu mẫu liên hệ khách hàng (HTML5 Form) | Biểu mẫu `<form>`, `<label for>`, các kiểu `<input>` (`text`, `email`, `tel`, `checkbox`), `<select>`, `<textarea>`, nút `submit`/`reset` | — |
 
 ## Cấu trúc thư mục
 
@@ -55,7 +56,10 @@ cse122-2551261013/
 │   ├── index.html
 │   ├── css/style.css
 │   └── images/
-└── ex09/
+├── ex09/
+│   ├── index.html
+│   └── css/style.css
+└── ex10/
     ├── index.html
     └── css/style.css
 ```
@@ -68,10 +72,10 @@ Các bài tập đều dùng HTML/CSS tĩnh với đường dẫn tương đối
    ```bash
    git clone https://github.com/duglong123/cse122-2551261013.git
    ```
-2. Mở trực tiếp tệp `exNN/index.html` (ví dụ `ex01/index.html` … `ex09/index.html`) bằng trình duyệt web, hoặc chạy bằng tiện ích **Live Server** trong trình soạn thảo.
+2. Mở trực tiếp tệp `exNN/index.html` (ví dụ `ex01/index.html` … `ex10/index.html`) bằng trình duyệt web, hoặc chạy bằng tiện ích **Live Server** trong trình soạn thảo.
 
 ## Quy chuẩn tổ chức bài làm
 
-- Mỗi bài nằm trong một thư mục `exNN` riêng biệt (`ex01`–`ex09`).
+- Mỗi bài nằm trong một thư mục `exNN` riêng biệt (`ex01`–`ex10`).
 - Toàn bộ CSS tách riêng tại `css/style.css` và liên kết bằng `<link rel="stylesheet" href="css/style.css">`.
 - Mọi tài nguyên ảnh đặt trong `images/` và tham chiếu bằng đường dẫn tương đối.

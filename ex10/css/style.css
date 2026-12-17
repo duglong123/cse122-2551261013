@@ -1,0 +1,152 @@
+:root {
+  --mau-chinh: #0f766e;
+  --mau-trang: #FFFFFF;
+  --mau-chu: #1e293b;
+  --mau-vien: #cbd5e1;
+  --bo-goc: 6px;
+  --khoang-cach: 16px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px var(--khoang-cach);
+  min-height: 100vh;
+  background-color: #EEF2F6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--mau-chu);
+}
+
+.the-form {
+  width: 100%;
+  max-width: 660px;
+  background-color: var(--mau-trang);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+}
+
+.the-form header {
+  background-color: var(--mau-chinh);
+  color: var(--mau-trang);
+  padding: 20px 26px;
+}
+
+.the-form header h1 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.the-form header p {
+  margin: 0;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.noi-dung-form {
+  padding: 24px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--khoang-cach);
+}
+
+.dong-2-cot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--khoang-cach);
+}
+
+.truong label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #334155;
+}
+
+.truong input,
+.truong select,
+.truong textarea {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid var(--mau-vien);
+  border-radius: var(--bo-goc);
+  font: inherit;
+  font-size: 14px;
+  color: var(--mau-chu);
+  background-color: var(--mau-trang);
+}
+
+.truong textarea {
+  resize: vertical;
+}
+
+.truong input:focus,
+.truong select:focus,
+.truong textarea:focus {
+  outline: none;
+  border-color: var(--mau-chinh);
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
+}
+
+.dong-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13.5px;
+}
+
+.dong-checkbox input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: var(--mau-chinh);
+  cursor: pointer;
+}
+
+.dong-checkbox label {
+  cursor: pointer;
+}
+
+.nhom-nut {
+  display: flex;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.nut {
+  padding: 10px 20px;
+  border: none;
+  border-radius: var(--bo-goc);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.nut-gui {
+  background-color: var(--mau-chinh);
+  color: var(--mau-trang);
+}
+
+.nut-gui:hover {
+  background-color: #0d625b;
+}
+
+.nut-nhap-lai {
+  background-color: #e2e8f0;
+  color: var(--mau-chu);
+}
+
+.nut-nhap-lai:hover {
+  background-color: #cbd5e1;
+}
