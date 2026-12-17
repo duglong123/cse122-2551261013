@@ -17,6 +17,7 @@ Repository lưu trữ các bài tập thực hành môn **CSE122** (Chương 1: 
 | [ex06](ex06/index.html) | Bảng danh sách “Các món ngon Hà Nội” | Bảng ngữ nghĩa (`<table>`, `<thead>`, `<tbody>`), `border-collapse`, tô màu dòng xen kẽ (`:nth-child(even)`) | `images/Bat.gif` |
 | [ex07](ex07/index.html) | Chương trình khuyến mãi dầu gội Double Rich | Dải tiêu đề kép (`<header>` + `.dai-phu`), CSS Grid 2 cột có vạch phân cách dọc (`1fr 1px 1fr`), ảnh nổi góc phải | `images/DoubleRich.jpg` |
 | [ex08](ex08/index.html) | Cổng thông tin chuyên mục “Ai? Cái gì? Ở đâu?” | Bố cục Sidebar Menu + Nội dung chính (`210px 1fr`), liên kết neo nội bộ (`#tinh-yeu`, `#top`), `scroll-behavior: smooth`, lưới bài viết kèm ảnh | 7 ảnh trong `images/` |
+| [ex09](ex09/index.html) | Trang Hồ sơ cá nhân trực tuyến (CV Online) | Thẻ CV 2 cột (`280px 1fr`), Avatar chữ tròn Flexbox (`border-radius: 50%`), thẻ kỹ năng dạng viên thuốc (`border-radius: 999px`) | — |
 
 ## Cấu trúc thư mục
 
@@ -50,10 +51,13 @@ cse122-2551261013/
 │   ├── index.html
 │   ├── css/style.css
 │   └── images/DoubleRich.jpg
-└── ex08/
+├── ex08/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/
+└── ex09/
     ├── index.html
-    ├── css/style.css
-    └── images/
+    └── css/style.css
 ```
 
 ## Cách xem bài làm
@@ -64,10 +68,10 @@ Các bài tập đều dùng HTML/CSS tĩnh với đường dẫn tương đối
    ```bash
    git clone https://github.com/duglong123/cse122-2551261013.git
    ```
-2. Mở trực tiếp tệp `exNN/index.html` (ví dụ `ex01/index.html` … `ex08/index.html`) bằng trình duyệt web, hoặc chạy bằng tiện ích **Live Server** trong trình soạn thảo.
+2. Mở trực tiếp tệp `exNN/index.html` (ví dụ `ex01/index.html` … `ex09/index.html`) bằng trình duyệt web, hoặc chạy bằng tiện ích **Live Server** trong trình soạn thảo.
 
 ## Quy chuẩn tổ chức bài làm
 
-- Mỗi bài nằm trong một thư mục `exNN` riêng biệt (`ex01`–`ex08`).
+- Mỗi bài nằm trong một thư mục `exNN` riêng biệt (`ex01`–`ex09`).
 - Toàn bộ CSS tách riêng tại `css/style.css` và liên kết bằng `<link rel="stylesheet" href="css/style.css">`.
 - Mọi tài nguyên ảnh đặt trong `images/` và tham chiếu bằng đường dẫn tương đối.
