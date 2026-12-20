@@ -1,9 +1,9 @@
-# CSE122 — Bài tập thực hành HTML5 & CSS
+# CSE122 — Bài tập thực hành HTML5, CSS3 & JavaScript
 
-Repository lưu trữ các bài tập thực hành môn **CSE122** (Chương 1: HTML5 cơ bản, thẻ ngữ nghĩa và định dạng CSS thuần).
+Repository lưu trữ các bài tập thực hành môn **CSE122** (HTML5 cơ bản, thẻ ngữ nghĩa, JavaScript tương tác và CSS3 hiện đại).
 
 - **Mã sinh viên:** `2551261013`
-- **Công nghệ:** HTML5, CSS3 thuần (không sử dụng thư viện hay framework ngoài)
+- **Công nghệ:** HTML5, CSS3 và JavaScript thuần (không sử dụng thư viện hay framework ngoài)
 
 ## Danh sách bài tập
 
@@ -20,6 +20,7 @@ Repository lưu trữ các bài tập thực hành môn **CSE122** (Chương 1: 
 | [ex09](ex09/index.html) | Trang Hồ sơ cá nhân trực tuyến (CV Online) | Thẻ CV 2 cột (`280px 1fr`), Avatar chữ tròn Flexbox (`border-radius: 50%`), thẻ kỹ năng dạng viên thuốc (`border-radius: 999px`) | — |
 | [ex10](ex10/index.html) | Trang Biểu mẫu liên hệ khách hàng (HTML5 Form) | Biểu mẫu `<form>`, `<label for>`, các kiểu `<input>` (`text`, `email`, `tel`, `checkbox`), `<select>`, `<textarea>`, nút `submit`/`reset` | — |
 | [ex11](ex11/index.html) | Thư viện ảnh danh thắng Việt Nam | Cặp thẻ `<figure>` / `<figcaption>`, lưới 3 cột (`repeat(3, 1fr)`), đồng bộ chiều cao ảnh (`height: 170px; object-fit: cover`), giao diện nền tối, responsive `@media` | 6 ảnh trong `images/` |
+| [ex12](ex12/index.html) | Ứng dụng In lịch tờ theo Ngày – Tháng – Năm | Biểu mẫu JavaScript (`Date`), tính thứ trong tuần, kiểm tra ngày hợp lệ, hiển thị lịch tờ 4 dòng kèm lời chào theo giờ | `images/Nen.gif` |
 
 ## Cấu trúc thư mục
 
@@ -63,27 +64,34 @@ cse122-2551261013/
 ├── ex10/
 │   ├── index.html
 │   └── css/style.css
-└── ex11/
+├── ex11/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/style.css
+│   └── images/
+└── ex12/
     ├── index.html
     ├── README.md
     ├── css/style.css
-    └── images/
+    ├── js/script.js
+    └── images/Nen.gif
 ```
 
 ## Cách xem bài làm
 
-Các bài tập đều dùng HTML/CSS tĩnh với đường dẫn tương đối, không cần cài đặt thư viện hay bước build:
+Các bài tập đều dùng HTML/CSS/JS tĩnh với đường dẫn tương đối, không cần cài đặt thư viện hay bước build:
 
 1. Clone repository về máy:
    ```bash
    git clone https://github.com/duglong123/cse122-2551261013.git
    ```
-2. Mở trực tiếp tệp `exNN/index.html` (ví dụ `ex01/index.html` … `ex11/index.html`) bằng trình duyệt web, hoặc chạy bằng tiện ích **Live Server** trong trình soạn thảo.
+2. Mở trực tiếp tệp `exNN/index.html` (ví dụ `ex01/index.html` … `ex12/index.html`) bằng trình duyệt web, hoặc chạy bằng tiện ích **Live Server** trong trình soạn thảo.
 
 ## Quy chuẩn tổ chức bài làm
 
-- Mỗi bài nằm trong một thư mục `exNN` riêng biệt (`ex01`–`ex11`).
+- Mỗi bài nằm trong một thư mục `exNN` riêng biệt (`ex01`–`ex12`).
 - Toàn bộ CSS tách riêng tại `css/style.css` và liên kết bằng `<link rel="stylesheet" href="css/style.css">`.
+- Các bài có tương tác JavaScript tách riêng tại `js/script.js`.
 - Mọi tài nguyên ảnh đặt trong `images/` và tham chiếu bằng đường dẫn tương đối.
 
 ## Tác giả
