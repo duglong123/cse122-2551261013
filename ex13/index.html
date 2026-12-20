@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đồng hồ số điện tử thời gian thực</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <main class="clock-app">
+    <header class="clock-header">
+      <h1 id="clock-title" class="visually-hidden">Đồng hồ số điện tử thời gian thực</h1>
+      <p id="clock-desc" class="visually-hidden">Hiển thị giờ, phút, giây hiện tại bằng chữ số LED 7 thanh kèm lời chào theo buổi trong ngày.</p>
+    </header>
+
+    <section class="clock-panel" aria-labelledby="clock-title" aria-describedby="clock-desc">
+      <div class="clock-display" role="timer" aria-live="off" aria-label="Thời gian hiện tại">
+        <span id="clock-sr-text" class="visually-hidden">00:00:00</span>
+        <img id="h1" class="digit-img" src="images/00.gif" alt="Chữ số hàng chục của giờ: 0" width="62" height="112" aria-hidden="true">
+        <img id="h2" class="digit-img" src="images/00.gif" alt="Chữ số hàng đơn vị của giờ: 0" width="62" height="112" aria-hidden="true">
+        <img class="colon-img" src="images/haicham.gif" alt="" width="28" height="112" aria-hidden="true">
+        <img id="m1" class="digit-img" src="images/00.gif" alt="Chữ số hàng chục của phút: 0" width="62" height="112" aria-hidden="true">
+        <img id="m2" class="digit-img" src="images/00.gif" alt="Chữ số hàng đơn vị của phút: 0" width="62" height="112" aria-hidden="true">
+        <img class="colon-img" src="images/haicham.gif" alt="" width="28" height="112" aria-hidden="true">
+        <img id="s1" class="digit-img" src="images/00.gif" alt="Chữ số hàng chục của giây: 0" width="62" height="112" aria-hidden="true">
+        <img id="s2" class="digit-img" src="images/00.gif" alt="Chữ số hàng đơn vị của giây: 0" width="62" height="112" aria-hidden="true">
+      </div>
+
+      <div class="greeting-card">
+        <p id="greeting" class="greeting-text">Chào buổi sáng</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
