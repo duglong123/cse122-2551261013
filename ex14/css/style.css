@@ -1,0 +1,146 @@
+:root {
+  color-scheme: light;
+  --color-primary: #2e7d32;
+  --color-primary-dark: #1b5e20;
+  --color-highlight: #ffeb3b;
+  --border-light: #e0e6df;
+  --bg-page: #f5f7f5;
+  --bg-surface: #ffffff;
+  --text-body: #374151;
+  --radius-card: 8px;
+  --grid-gap: 18px;
+  --img-height: 150px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 28px 16px;
+  min-height: 100vh;
+  background-color: var(--bg-page);
+  color: var(--text-body);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.page-wrapper {
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+  background-color: var(--bg-surface);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+header {
+  background-color: var(--color-primary);
+  color: var(--color-highlight);
+  text-align: center;
+  padding: 18px 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-highlight);
+}
+
+.dan-nhap {
+  margin: 0;
+  padding: 14px 24px;
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.5;
+  color: var(--color-primary-dark);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.luoi-ky-quan {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--grid-gap);
+  padding: 20px 24px 24px;
+}
+
+.the {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.the:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(46, 125, 50, 0.14);
+}
+
+.the img {
+  display: block;
+  width: 100%;
+  height: var(--img-height);
+  object-fit: cover;
+  border-bottom: 3px solid var(--color-primary);
+}
+
+.card-body {
+  padding: 12px 14px 14px;
+}
+
+.card-title {
+  margin: 0 0 6px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-primary-dark);
+}
+
+.card-desc {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-body);
+}
+
+@media (max-width: 900px) {
+  .luoi-ky-quan {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 18px 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 16px 10px;
+  }
+
+  header h1 {
+    font-size: 20px;
+  }
+
+  .dan-nhap {
+    padding: 12px 16px;
+    font-size: 13.5px;
+  }
+
+  .luoi-ky-quan {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .the {
+    transition: none;
+  }
+
+  .the:hover {
+    transform: none;
+  }
+}
