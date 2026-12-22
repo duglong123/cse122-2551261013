@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Danh sách việc cần làm</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <div class="page">
+    <article class="ung-dung" aria-labelledby="todo-title" aria-describedby="todo-desc">
+      <header class="app-header">
+        <h1 id="todo-title">Danh sách việc cần làm</h1>
+        <p id="todo-desc" class="app-subtitle">Thêm việc mới, đánh dấu hoàn thành hoặc xoá — tất cả bằng JavaScript.</p>
+      </header>
+
+      <main class="app-body">
+        <form class="thanh-nhap" id="todo-form" autocomplete="off">
+          <label class="visually-hidden" for="todo-input">Tên công việc mới</label>
+          <input type="text" id="todo-input" name="task" placeholder="Nhập tên công việc mới..." maxlength="120" required>
+          <button type="submit" class="btn-add">Thêm</button>
+        </form>
+
+        <section class="task-section" aria-label="Danh sách công việc">
+          <ul id="todo-list" class="task-list"></ul>
+        </section>
+      </main>
+
+      <footer class="chan-trang">
+        <p id="todo-remaining" role="status" aria-live="polite">Còn 0 việc chưa hoàn thành</p>
+      </footer>
+    </article>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
