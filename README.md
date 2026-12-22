@@ -23,6 +23,7 @@ Repository lưu trữ các bài tập thực hành môn **CSE122** (HTML5 cơ b�
 | [ex12](ex12/index.html) | Ứng dụng In lịch tờ theo Ngày – Tháng – Năm | Biểu mẫu JavaScript (`Date`), tính thứ trong tuần, kiểm tra ngày hợp lệ, hiển thị lịch tờ 4 dòng kèm lời chào theo giờ | `images/Nen.gif` |
 | [ex13](ex13/index.html) | Đồng hồ số điện tử thời gian thực (`setInterval`) | Cập nhật giờ/phút/giây bằng `setInterval`, tách chữ số (`Math.floor(n/10)`, `n%10`), dấu hai chấm nhấp nháy, lời chào theo buổi | 11 ảnh GIF trong `images/` |
 | [ex14](ex14/index.html) | Trang chuyên đề “6 Kỳ quan thiên nhiên Việt Nam” | Kết xuất thẻ động từ mảng đối tượng JS (`createElement`, `DocumentFragment`), dải tiêu đề `#2E7D32`/`#FFEB3B`, lưới 3 cột `repeat(3, 1fr)` | 6 ảnh trong `images/` |
+| [ex15](ex15/index.html) | Ứng dụng Máy tính bỏ túi đơn giản (Calculator) | Lưới bàn phím CSS Grid 4 cột (`repeat(4, 1fr)`), màn hình số monospace, hỗ trợ bấm nút & bàn phím, phân tích biểu thức an toàn không dùng `eval()` | — |
 
 ## Cấu trúc thư mục
 
@@ -83,12 +84,18 @@ cse122-2551261013/
 │   ├── css/style.css
 │   ├── js/script.js
 │   └── images/
-└── ex14/
+├── ex14/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/style.css
+│   ├── js/script.js
+│   └── images/
+└── ex15/
     ├── index.html
     ├── README.md
     ├── css/style.css
     ├── js/script.js
-    └── images/
+    └── images/preview.png
 ```
 
 ## Cách xem bài làm
@@ -99,11 +106,11 @@ Các bài tập đều dùng HTML/CSS/JS tĩnh với đường dẫn tương đ�
    ```bash
    git clone https://github.com/duglong123/cse122-2551261013.git
    ```
-2. Mở trực tiếp tệp `exNN/index.html` (ví dụ `ex01/index.html` … `ex14/index.html`) bằng trình duyệt web, hoặc chạy bằng tiện ích **Live Server** trong trình soạn thảo.
+2. Mở trực tiếp tệp `exNN/index.html` (ví dụ `ex01/index.html` … `ex15/index.html`) bằng trình duyệt web, hoặc chạy bằng tiện ích **Live Server** trong trình soạn thảo.
 
 ## Quy chuẩn tổ chức bài làm
 
-- Mỗi bài nằm trong một thư mục `exNN` riêng biệt (`ex01`–`ex14`).
+- Mỗi bài nằm trong một thư mục `exNN` riêng biệt (`ex01`–`ex15`).
 - Toàn bộ CSS tách riêng tại `css/style.css` và liên kết bằng `<link rel="stylesheet" href="css/style.css">`.
 - Các bài có tương tác JavaScript tách riêng tại `js/script.js`.
 - Mọi tài nguyên ảnh đặt trong `images/` và tham chiếu bằng đường dẫn tương đối.
