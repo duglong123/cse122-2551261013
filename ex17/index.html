@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng ký tài khoản</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <div class="page">
+    <form class="thedk" id="signup-form" novalidate aria-labelledby="signup-title" aria-describedby="signup-desc">
+      <header class="form-header">
+        <h1 id="signup-title">Đăng ký tài khoản</h1>
+        <p id="signup-desc" class="form-subtitle">Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
+      </header>
+
+      <main class="form-body">
+        <section class="field" aria-label="Thông tin họ và tên">
+          <label for="fullname">Họ và tên</label>
+          <input type="text" id="fullname" name="fullname" autocomplete="name" placeholder="Nguyễn Văn An" aria-describedby="fullname-message">
+          <div class="tb" id="fullname-message" aria-live="polite"></div>
+        </section>
+
+        <section class="field" aria-label="Thông tin email">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" placeholder="an.nv@tlu.edu.vn" aria-describedby="email-message">
+          <div class="tb" id="email-message" aria-live="polite"></div>
+        </section>
+
+        <section class="field" aria-label="Thông tin mật khẩu">
+          <label for="password">Mật khẩu</label>
+          <input type="password" id="password" name="password" autocomplete="new-password" placeholder="Ít nhất 6 ký tự" aria-describedby="password-message">
+          <div class="tb" id="password-message" aria-live="polite"></div>
+        </section>
+
+        <section class="field" aria-label="Xác nhận mật khẩu">
+          <label for="confirm-password">Xác nhận mật khẩu</label>
+          <input type="password" id="confirm-password" name="confirm-password" autocomplete="new-password" placeholder="Nhập lại mật khẩu" aria-describedby="confirm-password-message">
+          <div class="tb" id="confirm-password-message" aria-live="polite"></div>
+        </section>
+
+        <button type="submit" class="submit-button">Đăng ký</button>
+        <p id="form-result" class="form-result" role="status" aria-live="polite"></p>
+      </main>
+    </form>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
