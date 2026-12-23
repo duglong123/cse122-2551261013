@@ -95,7 +95,12 @@ cse122-2551261013/
 │  ├── README.md
 │  ├── css/style.css
 │  └── js/script.js
-└── ex16/
+├── ex16/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/style.css
+│   └── js/script.js
+└── ex17/
     ├── index.html
     ├── README.md
     ├── css/style.css
