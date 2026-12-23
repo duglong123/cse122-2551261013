@@ -90,12 +90,16 @@ cse122-2551261013/
 │   ├── css/style.css
 │   ├── js/script.js
 │   └── images/
-└── ex15/
+├── ex15/
+│  ├── index.html
+│  ├── README.md
+│  ├── css/style.css
+│  └── js/script.js
+└── ex16/
     ├── index.html
     ├── README.md
     ├── css/style.css
-    ├── js/script.js
-    └── images/preview.png
+    └── js/script.js
 ```
 
 ## Cách xem bài làm
