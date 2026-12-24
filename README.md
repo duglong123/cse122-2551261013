@@ -24,102 +24,49 @@ Repository lưu trữ các bài tập thực hành môn **CSE122** (HTML5 cơ b�
 | [ex13](ex13/index.html) | Đồng hồ số điện tử thời gian thực (`setInterval`) | Cập nhật giờ/phút/giây bằng `setInterval`, tách chữ số (`Math.floor(n/10)`, `n%10`), dấu hai chấm nhấp nháy, lời chào theo buổi | 11 ảnh GIF trong `images/` |
 | [ex14](ex14/index.html) | Trang chuyên đề “6 Kỳ quan thiên nhiên Việt Nam” | Kết xuất thẻ động từ mảng đối tượng JS (`createElement`, `DocumentFragment`), dải tiêu đề `#2E7D32`/`#FFEB3B`, lưới 3 cột `repeat(3, 1fr)` | 6 ảnh trong `images/` |
 | [ex15](ex15/index.html) | Ứng dụng Máy tính bỏ túi đơn giản (Calculator) | Lưới bàn phím CSS Grid 4 cột (`repeat(4, 1fr)`), màn hình số monospace, hỗ trợ bấm nút & bàn phím, phân tích biểu thức an toàn không dùng `eval()` | — |
+| [ex16](ex16/index.html) | Ứng dụng Quản lý danh sách việc cần làm (Todo List) | Thêm, hoàn thành, xoá công việc; cập nhật số việc còn lại; thao tác DOM bằng JavaScript | `images/preview.png` |
+| [ex17](ex17/index.html) | Kiểm tra dữ liệu biểu mẫu đăng ký | Kiểm tra họ tên, email hỗ trợ tên miền Unicode, mật khẩu và xác nhận; vùng thông báo có `aria-live` và `aria-atomic` | `images/preview.png` |
+| [ex18](ex18/index.html) | Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột | HTML5 ngữ nghĩa, CSS Grid, Multi-column, responsive và dark mode | `images/preview.png`, `images/Diendien.jpg` |
 
 ## Cấu trúc thư mục
 
 ```text
 cse122-2551261013/
 ├── README.md
-├── ex01/
-│   ├── index.html
-│   └── css/style.css
-├── ex02/
-│   ├── index.html
-│   ├── css/style.css
-│   └── images/greatwall.jpg
-├── ex03/
-│   ├── index.html
-│   ├── css/style.css
-│   └── images/vinh-ha-long.jpg
-├── ex04/
-│   ├── index.html
-│   ├── css/style.css
-│   └── images/da-nang.jpg
-├── ex05/
-│   ├── index.html
-│   ├── css/style.css
-│   └── images/Rose.gif
-├── ex06/
-│   ├── index.html
-│   ├── css/style.css
-│   └── images/Bat.gif
-├── ex07/
-│   ├── index.html
-│   ├── css/style.css
-│   └── images/DoubleRich.jpg
-├── ex08/
-│   ├── index.html
-│   ├── css/style.css
-│   └── images/
-├── ex09/
-│   ├── index.html
-│   └── css/style.css
-├── ex10/
-│   ├── index.html
-│   └── css/style.css
-├── ex11/
-│   ├── index.html
-│   ├── README.md
-│   ├── css/style.css
-│   └── images/
-├── ex12/
-│   ├── index.html
-│   ├── README.md
-│   ├── css/style.css
-│   ├── js/script.js
-│   └── images/Nen.gif
-├── ex13/
-│   ├── index.html
-│   ├── README.md
-│   ├── css/style.css
-│   ├── js/script.js
-│   └── images/
-├── ex14/
-│   ├── index.html
-│   ├── README.md
-│   ├── css/style.css
-│   ├── js/script.js
-│   └── images/
-├── ex15/
-│  ├── index.html
-│  ├── README.md
-│  ├── css/style.css
-│  └── js/script.js
+├── package.json
+├── ex01/ … ex15/ (mỗi bài gồm index.html và css/style.css; bài có JS/ảnh có js/ và images/)
 ├── ex16/
 │   ├── index.html
 │   ├── README.md
 │   ├── css/style.css
+│   ├── images/preview.png
 │   └── js/script.js
-└── ex17/
+├── ex17/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/style.css
+│   ├── images/preview.png
+│   └── js/script.js
+└── ex18/
     ├── index.html
     ├── README.md
     ├── css/style.css
-    └── js/script.js
+    └── images/ (Diendien.jpg, preview.png)
 ```
 
 ## Cách xem bài làm
 
-Các bài tập đều dùng HTML/CSS/JS tĩnh với đường dẫn tương đối, không cần cài đặt thư viện hay bước build:
+Các bài tập dùng HTML/CSS/JS tĩnh với đường dẫn tương đối, không cần bước build:
 
 1. Clone repository về máy:
    ```bash
    git clone https://github.com/duglong123/cse122-2551261013.git
    ```
-2. Mở trực tiếp tệp `exNN/index.html` (ví dụ `ex01/index.html` … `ex15/index.html`) bằng trình duyệt web, hoặc chạy bằng tiện ích **Live Server** trong trình soạn thảo.
+2. Chạy `npm start` (cần Python trong PATH), rồi mở `http://localhost:8000/ex18/` hoặc thư mục bài tập cần xem. Bạn cũng có thể mở trực tiếp `exNN/index.html` hoặc dùng tiện ích **Live Server**.
 
 ## Quy chuẩn tổ chức bài làm
 
-- Mỗi bài nằm trong một thư mục `exNN` riêng biệt (`ex01`–`ex15`).
+- Mỗi bài nằm trong một thư mục `exNN` riêng biệt (`ex01`–`ex18` trong phạm vi README này).
 - Toàn bộ CSS tách riêng tại `css/style.css` và liên kết bằng `<link rel="stylesheet" href="css/style.css">`.
 - Các bài có tương tác JavaScript tách riêng tại `js/script.js`.
 - Mọi tài nguyên ảnh đặt trong `images/` và tham chiếu bằng đường dẫn tương đối.
