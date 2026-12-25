@@ -1,0 +1,96 @@
+:root {
+  color-scheme: light dark;
+  --sidebar-width: 230px;
+  --progress-height: 6px;
+  --surface-page: #f8f9fa;
+  --surface-card: #ffffff;
+  --surface-sidebar: #181c20;
+  --text-main: #212529;
+  --border-subtle: #e5e7eb;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface-page: #0f172a;
+    --surface-card: #1e293b;
+    --surface-sidebar: #0b1120;
+    --text-main: #f1f5f9;
+    --border-subtle: #334155;
+  }
+
+  body.bg-1 {
+    background-color: var(--surface-page);
+    color: var(--text-main);
+  }
+
+  .sidebar {
+    background-color: var(--surface-sidebar);
+  }
+
+  .card {
+    background-color: var(--surface-card);
+    color: var(--text-main);
+  }
+
+  .card-header.bg-white {
+    background-color: var(--surface-card);
+    color: var(--text-main);
+    border-bottom-color: var(--border-subtle);
+  }
+
+  .list-group-item {
+    background-color: var(--surface-card);
+    color: var(--text-main);
+    border-color: var(--border-subtle);
+  }
+
+  .fg-3 {
+    color: #94a3b8;
+  }
+}
+
+.sidebar {
+  width: var(--sidebar-width);
+  flex-shrink: 0;
+}
+
+.progress {
+  --bs-progress-height: var(--progress-height);
+  height: var(--progress-height);
+}
+
+.dashboard-main-col {
+  min-width: 0;
+}
+
+@media (max-width: 900px) {
+  .sidebar {
+    width: 195px;
+  }
+
+  .dashboard-main-col {
+    padding: 1.25rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard-layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .dashboard-main-col {
+    padding: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .progress-bar,
+  .nav-link,
+  .btn {
+    transition: none;
+  }
+}
