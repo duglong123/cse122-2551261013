@@ -1,0 +1,96 @@
+:root {
+  color-scheme: light dark;
+  --page-dark-bg: #0f172a;
+  --surface-dark-bg: #1e293b;
+  --surface-dark-border: #334155;
+  --input-dark-bg: #0f172a;
+  --text-dark-primary: #f1f5f9;
+  --text-dark-muted: #94a3b8;
+  --card-max-width: 720px;
+}
+
+.club-card {
+  max-width: var(--card-max-width);
+  overflow: hidden;
+}
+
+.skill-fieldset {
+  border: 0;
+  margin: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.skill-fieldset legend {
+  float: none;
+  width: auto;
+  padding: 0;
+  margin-bottom: 0.5rem;
+}
+
+.club-card .card-header {
+  padding-top: 0.9rem;
+  padding-bottom: 0.9rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  body.bg-1 {
+    background-color: var(--page-dark-bg);
+    color: var(--text-dark-primary);
+  }
+
+  .club-card {
+    background-color: var(--surface-dark-bg);
+    border-color: var(--surface-dark-border);
+    color: var(--text-dark-primary);
+  }
+
+  .club-card .form-control {
+    background-color: var(--input-dark-bg);
+    border-color: var(--surface-dark-border);
+    color: var(--text-dark-primary);
+  }
+
+  .club-card .form-control::placeholder {
+    color: var(--text-dark-muted);
+  }
+
+  .club-card .form-label,
+  .club-card label,
+  .skill-fieldset legend {
+    color: var(--text-dark-primary);
+  }
+}
+
+@media (max-width: 900px) {
+  body.py-7 {
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .club-card .card-body {
+    padding: 1.15rem;
+  }
+
+  .club-card .text-end {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 0.65rem;
+    text-align: stretch;
+  }
+
+  .club-card .text-end .me-3 {
+    margin-right: 0;
+    margin-inline-end: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .club-card *,
+  .club-card *::before,
+  .club-card *::after {
+    transition: none;
+  }
+}
