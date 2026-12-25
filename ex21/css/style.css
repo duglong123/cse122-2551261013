@@ -1,0 +1,312 @@
+:root {
+  color-scheme: light dark;
+  --brand-red: #c62828;
+  --brand-red-dark: #8e0000;
+  --bg-page: #f8fafc;
+  --bg-main: #ffffff;
+  --bg-ads: #ffffff;
+  --bg-card: #f8fafc;
+  --bg-topic: #fff8e1;
+  --border-topic: #fcd34d;
+  --text-topic: #92400e;
+  --text-primary: #1e293b;
+  --text-muted: #475569;
+  --border-subtle: #e2e8f0;
+  --focus-ring: #facc15;
+  --banner-text: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-page: #0f172a;
+    --bg-main: #1e293b;
+    --bg-ads: #1e293b;
+    --bg-card: #0f172a;
+    --bg-topic: #422006;
+    --border-topic: #a16207;
+    --text-topic: #fde68a;
+    --text-primary: #f1f5f9;
+    --text-muted: #cbd5e1;
+    --border-subtle: #334155;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.portal-layout {
+  display: grid;
+  grid-template-columns: 200px 1fr 220px;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "banner banner banner"
+    "menu main qc";
+  min-height: 100vh;
+}
+
+.portal-banner {
+  grid-area: banner;
+  background:
+    linear-gradient(90deg, rgba(198, 40, 40, 0.92), rgba(142, 0, 0, 0.88)),
+    url("../images/Nen_banner.jpg") center / cover no-repeat;
+  background-color: var(--brand-red);
+  color: var(--banner-text);
+  padding: 18px 24px;
+  border-bottom: 3px solid var(--brand-red-dark);
+}
+
+.banner-inner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.banner-logo {
+  width: 56px;
+  height: 56px;
+  border-radius: 10px;
+  object-fit: contain;
+  flex: none;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.portal-banner h1 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.25;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.portal-menu {
+  grid-area: menu;
+  background: linear-gradient(180deg, var(--brand-red), var(--brand-red-dark));
+  padding: 14px 0;
+}
+
+.menu-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-link {
+  display: block;
+  padding: 11px 18px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  line-height: 1.4;
+  border-left: 4px solid transparent;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.menu-link:hover,
+.menu-link.is-active {
+  background-color: rgba(255, 255, 255, 0.16);
+  border-left-color: #fde68a;
+}
+
+.menu-link:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: -2px;
+}
+
+.portal-main {
+  grid-area: main;
+  padding: 26px 28px;
+  background-color: var(--bg-main);
+  border-right: 1px solid var(--border-subtle);
+}
+
+.lesson-title {
+  margin: 0 0 16px;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--brand-red);
+}
+
+@media (prefers-color-scheme: dark) {
+  .lesson-title {
+    color: #f87171;
+  }
+}
+
+.topic-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  list-style: none;
+  margin: 0 0 20px;
+  padding: 12px 18px;
+  background-color: var(--bg-topic);
+  border: 1px solid var(--border-topic);
+  border-radius: 999px;
+  color: var(--text-topic);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.topic-bar li::before {
+  content: "• ";
+  font-weight: 700;
+}
+
+.exercise-card {
+  padding: 18px 20px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  margin-bottom: 22px;
+}
+
+.exercise-prompt {
+  margin: 0 0 12px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.exercise-preview {
+  padding: 18px 16px;
+  background-color: var(--bg-main);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  text-align: center;
+}
+
+.exercise-preview p {
+  margin: 4px 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--text-primary);
+}
+
+.exercise-preview p:first-child {
+  font-weight: 700;
+}
+
+.lesson-summary {
+  padding: 14px 0;
+  border-top: 1px dashed var(--border-subtle);
+}
+
+.lesson-summary h2 {
+  margin: 0 0 6px;
+  font-size: 16px;
+  color: var(--text-primary);
+}
+
+.lesson-summary p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.portal-ads {
+  grid-area: qc;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 18px 16px;
+  background-color: var(--bg-ads);
+}
+
+.ad-card {
+  margin: 0;
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: var(--bg-card);
+}
+
+.ad-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.ad-card figcaption {
+  padding: 8px 10px;
+  font-size: 12.5px;
+  line-height: 1.35;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+@media (max-width: 900px) {
+  .portal-layout {
+    grid-template-columns: 180px 1fr;
+    grid-template-areas:
+      "banner banner"
+      "menu main"
+      "qc qc";
+  }
+
+  .portal-main {
+    border-right: 0;
+  }
+
+  .portal-ads {
+    flex-direction: row;
+    border-top: 1px solid var(--border-subtle);
+  }
+
+  .ad-card {
+    flex: 1;
+  }
+}
+
+@media (max-width: 600px) {
+  .portal-layout {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "banner"
+      "menu"
+      "main"
+      "qc";
+  }
+
+  .portal-banner {
+    padding: 14px 16px;
+  }
+
+  .portal-banner h1 {
+    font-size: 20px;
+  }
+
+  .portal-menu {
+    padding: 8px 0;
+  }
+
+  .portal-main {
+    padding: 18px 16px;
+  }
+
+  .topic-bar {
+    border-radius: 12px;
+  }
+
+  .portal-ads {
+    flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu-link {
+    transition: none;
+  }
+}
