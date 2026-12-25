@@ -48,11 +48,11 @@ cse122-2551261013/
 │   ├── css/style.css
 │   ├── images/preview.png
 │   └── js/script.js
-└── ex18/
-    ├── index.html
-    ├── README.md
-    ├── css/style.css
-    └── images/ (Diendien.jpg, preview.png)
+├── ex18/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/style.css
+│   └── images/ (Diendien.jpg, preview.png)
 └── ex19/
     ├── index.html
     ├── README.md
