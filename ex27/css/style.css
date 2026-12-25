@@ -1,0 +1,118 @@
+:root {
+  color-scheme: light dark;
+  --card-img-height: 175px;
+  --page-dark-bg: #0f172a;
+  --surface-dark-bg: #1e293b;
+  --surface-dark-border: #334155;
+  --accent-dark-bg: #1e3a5f;
+  --accent-dark-text: #bfdbfe;
+  --heading-dark-danger: #f87171;
+  --text-dark-primary: #f1f5f9;
+  --text-dark-muted: #cbd5e1;
+}
+
+.card-img-top {
+  height: var(--card-img-height);
+  width: 100%;
+  object-fit: cover;
+}
+
+.dialog {
+  max-width: 520px;
+  width: calc(100% - 2rem);
+}
+
+@media (prefers-color-scheme: dark) {
+  body.bg-1 {
+    background-color: var(--page-dark-bg);
+    color: var(--text-dark-primary);
+  }
+
+  .page-header h1.fg-danger {
+    color: var(--heading-dark-danger);
+  }
+
+  .card {
+    background-color: var(--surface-dark-bg);
+    border-color: var(--surface-dark-border);
+    color: var(--text-dark-primary);
+  }
+
+  .card-text.fg-3 {
+    color: var(--text-dark-muted);
+  }
+
+  .accordion {
+    background-color: var(--surface-dark-bg);
+    border-color: var(--surface-dark-border);
+  }
+
+  .accordion-item {
+    background-color: var(--surface-dark-bg);
+    border-color: var(--surface-dark-border);
+    color: var(--text-dark-primary);
+  }
+
+  .accordion-header {
+    background-color: var(--surface-dark-bg);
+    color: var(--text-dark-primary);
+  }
+
+  .accordion-item[open] > .accordion-header {
+    background-color: var(--accent-dark-bg);
+    color: var(--accent-dark-text);
+  }
+
+  .accordion-body {
+    background-color: var(--surface-dark-bg);
+    color: var(--text-dark-muted);
+  }
+
+  .dialog {
+    background-color: var(--surface-dark-bg);
+    border-color: var(--surface-dark-border);
+    color: var(--text-dark-primary);
+  }
+
+  .dialog-header,
+  .dialog-footer {
+    border-color: var(--surface-dark-border);
+  }
+
+  .dialog-body {
+    color: var(--text-dark-muted);
+  }
+}
+
+@media (max-width: 900px) {
+  body.py-7 {
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+  }
+
+  .card-img-top {
+    height: 165px;
+  }
+}
+
+@media (max-width: 600px) {
+  .card-img-top {
+    height: 190px;
+  }
+
+  .accordion-header,
+  .accordion-body {
+    padding-inline: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .accordion-item,
+  .accordion-icon,
+  .dialog,
+  button {
+    transition: none;
+    animation: none;
+  }
+}
