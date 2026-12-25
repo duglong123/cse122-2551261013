@@ -1,0 +1,238 @@
+:root {
+  color-scheme: light dark;
+  --nen: #ffffff;
+  --chu: #0f172a;
+  --the: #f1f5f9;
+  --vien: #e2e8f0;
+  --nhan: #2563eb;
+  --phu: #475569;
+  --knob: #ffffff;
+  --switch-off: #cbd5e1;
+  --shell-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+  --focus-ring: #f59e0b;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --nen: #0f172a;
+    --chu: #e2e8f0;
+    --the: #1e293b;
+    --vien: #334155;
+    --nhan: #60a5fa;
+    --phu: #cbd5e1;
+    --shell-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+  }
+}
+
+body.sang {
+  --nen: #ffffff;
+  --chu: #0f172a;
+  --the: #f1f5f9;
+  --vien: #e2e8f0;
+  --nhan: #2563eb;
+  --phu: #475569;
+  --shell-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+}
+
+body.toi {
+  --nen: #0f172a;
+  --chu: #e2e8f0;
+  --the: #1e293b;
+  --vien: #334155;
+  --nhan: #60a5fa;
+  --phu: #cbd5e1;
+  --shell-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 20px;
+  min-height: 100vh;
+  background-color: var(--nen);
+  color: var(--chu);
+  font-family: Arial, Helvetica, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.theme-page {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.theme-shell {
+  width: 100%;
+  max-width: 960px;
+  padding: 28px 32px 30px;
+  background-color: var(--nen);
+  border: 1px solid var(--vien);
+  border-radius: 14px;
+  box-shadow: var(--shell-shadow);
+  transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.thanh-dau {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--vien);
+  transition: border-color 0.3s ease;
+}
+
+.thanh-dau h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--chu);
+  transition: color 0.3s ease;
+}
+
+.cong-gat {
+  position: relative;
+  flex: none;
+  width: 64px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background-color: var(--switch-off);
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+.cong-gat[aria-checked="true"] {
+  background-color: var(--nhan);
+}
+
+.cong-gat:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+.toggle-knob {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: var(--knob);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  transition: transform 0.25s ease;
+}
+
+.cong-gat[aria-checked="true"] .toggle-knob {
+  transform: translateX(32px);
+}
+
+.card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.feature-card {
+  padding: 20px 22px;
+  background-color: var(--the);
+  border: 1px solid var(--vien);
+  border-radius: 10px;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.feature-card h2 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--nhan);
+  transition: color 0.3s ease;
+}
+
+.feature-card p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--chu);
+  transition: color 0.3s ease;
+}
+
+.feature-card code {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.92em;
+  color: var(--chu);
+}
+
+.status-bar {
+  margin-top: 22px;
+  font-size: 14px;
+  color: var(--phu);
+  transition: color 0.3s ease;
+}
+
+.status-bar p {
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  body {
+    padding: 28px 16px;
+  }
+
+  .theme-shell {
+    padding: 24px 22px;
+  }
+
+  .thanh-dau h1 {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 18px 12px;
+  }
+
+  .theme-shell {
+    padding: 20px 16px;
+  }
+
+  .thanh-dau h1 {
+    font-size: 21px;
+  }
+
+  .feature-card {
+    padding: 16px;
+  }
+
+  .feature-card h2 {
+    font-size: 16px;
+  }
+
+  .feature-card p {
+    font-size: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body,
+  .theme-shell,
+  .thanh-dau,
+  .thanh-dau h1,
+  .cong-gat,
+  .toggle-knob,
+  .feature-card,
+  .feature-card h2,
+  .feature-card p,
+  .status-bar {
+    transition: none;
+  }
+}
