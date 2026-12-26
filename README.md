@@ -28,6 +28,7 @@ Repository lưu trữ các bài tập thực hành môn **CSE122** (HTML5 cơ b�
 | [ex17](ex17/index.html) | Kiểm tra dữ liệu biểu mẫu đăng ký | Kiểm tra họ tên, email hỗ trợ tên miền Unicode, mật khẩu và xác nhận; vùng thông báo có `aria-live` và `aria-atomic` | `images/preview.png` |
 | [ex18](ex18/index.html) | Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột | HTML5 ngữ nghĩa, CSS Grid, Multi-column, responsive và dark mode | `images/preview.png`, `images/Diendien.jpg` |
 | [ex19](ex19/index.html) | Trang địa danh “Mũi Né – Huyền bí và quyến rũ” | HTML5 ngữ nghĩa, bố cục CSS Grid 2 cột, tiêu đề đổ bóng kép, khung nội dung viền nét đứt, responsive và dark mode | `images/preview.png`, `images/muine.jpg` |
+| [ex20](ex20/index.html) | Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter | 13 hiệu ứng ảnh với CSS `filter`, `transform`, `mask-image` và SVG Filter; điều khiển bằng JavaScript, responsive và dark mode | `images/preview.png` |
 
 ## Cấu trúc thư mục
 
@@ -53,11 +54,17 @@ cse122-2551261013/
 │   ├── README.md
 │   ├── css/style.css
 │   └── images/ (Diendien.jpg, preview.png)
-└── ex19/
+├── ex19/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/style.css
+│   └── images/ (muine.jpg, preview.png)
+└── ex20/
     ├── index.html
     ├── README.md
     ├── css/style.css
-    └── images/ (muine.jpg, preview.png)
+    ├── images/ (preview.png và ảnh demo)
+    └── js/script.js
 ```
 
 ## Cách xem bài làm
@@ -68,11 +75,11 @@ Các bài tập dùng HTML/CSS/JS tĩnh với đường dẫn tương đối, kh
    ```bash
    git clone https://github.com/duglong123/cse122-2551261013.git
    ```
-2. Chạy `npm start` (cần Python trong PATH), rồi mở `http://localhost:8000/ex19/` hoặc thư mục bài tập cần xem. Bạn cũng có thể mở trực tiếp `exNN/index.html` hoặc dùng tiện ích **Live Server**.
+2. Chạy `npm start` (cần Python trong PATH), rồi mở `http://localhost:8000/ex20/` hoặc thư mục bài tập cần xem. Bạn cũng có thể mở trực tiếp `exNN/index.html` hoặc dùng tiện ích **Live Server**.
 
 ## Quy chuẩn tổ chức bài làm
 
-- Mỗi bài nằm trong một thư mục `exNN` riêng biệt (`ex01`–`ex19` trong phạm vi README này).
+- Mỗi bài nằm trong một thư mục `exNN` riêng biệt (`ex01`–`ex20` trong phạm vi README này).
 - Toàn bộ CSS tách riêng tại `css/style.css` và liên kết bằng `<link rel="stylesheet" href="css/style.css">`.
 - Các bài có tương tác JavaScript tách riêng tại `js/script.js`.
 - Mọi tài nguyên ảnh đặt trong `images/` và tham chiếu bằng đường dẫn tương đối.
