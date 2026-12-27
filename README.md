@@ -30,6 +30,7 @@ Repository lưu trữ các bài tập thực hành môn **CSE122** (HTML5 cơ b�
 | [ex19](ex19/index.html) | Trang địa danh “Mũi Né – Huyền bí và quyến rũ” | HTML5 ngữ nghĩa, bố cục CSS Grid 2 cột, tiêu đề đổ bóng kép, khung nội dung viền nét đứt, responsive và dark mode | `images/preview.png`, `images/muine.jpg` |
 | [ex20](ex20/index.html) | Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter | 13 hiệu ứng ảnh với CSS `filter`, `transform`, `mask-image` và SVG Filter; điều khiển bằng JavaScript, responsive và dark mode | `images/preview.png` |
 | [ex21](ex21/index.html) | Bố cục cổng thông tin 4 vùng với CSS Grid Areas | Bố cục `banner`, `menu`, `main`, `qc` bằng `grid-template-areas`; responsive 3 cột, 2 cột và 1 cột | 4 ảnh trong `images/` |
+| [ex22](ex22/index.html) | Chuyển đổi giao diện Sáng / Tối với CSS Variables & JavaScript | Biến CSS cho hai giao diện, công tắc truy cập được, ghi nhớ lựa chọn bằng `localStorage` và mặc định theo giao diện hệ thống | `images/preview.png` |
 
 ## Cấu trúc thư mục
 
@@ -66,11 +67,17 @@ cse122-2551261013/
 │   ├── css/style.css
 │   ├── images/ (preview.png và ảnh demo)
 │   └── js/script.js
-└── ex21/
+├── ex21/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/style.css
+│   └── images/ (LogoTT.gif, Nen_banner.jpg, Qcao01.gif, Qcao02.gif, preview.png)
+└── ex22/
     ├── index.html
     ├── README.md
     ├── css/style.css
-    └── images/ (LogoTT.gif, Nen_banner.jpg, Qcao01.gif, Qcao02.gif, preview.png)
+    ├── images/preview.png
+    └── js/script.js
 ```
 
 ## Cách xem bài làm
@@ -81,11 +88,11 @@ Các bài tập dùng HTML/CSS/JS tĩnh với đường dẫn tương đối, kh
    ```bash
    git clone https://github.com/duglong123/cse122-2551261013.git
    ```
-2. Chạy `npm start` (cần Python trong PATH), rồi mở `http://localhost:8000/ex21/` hoặc thư mục bài tập cần xem. Bạn cũng có thể mở trực tiếp `exNN/index.html` hoặc dùng tiện ích **Live Server**.
+2. Chạy `npm start` (cần Python trong PATH), rồi mở `http://localhost:8000/ex22/` hoặc thư mục bài tập cần xem. Bạn cũng có thể mở trực tiếp `exNN/index.html` hoặc dùng tiện ích **Live Server**.
 
 ## Quy chuẩn tổ chức bài làm
 
-- Mỗi bài nằm trong một thư mục `exNN` riêng biệt (`ex01`–`ex21` trong phạm vi README này).
+- Mỗi bài nằm trong một thư mục `exNN` riêng biệt (`ex01`–`ex22` trong phạm vi README này).
 - Toàn bộ CSS tách riêng tại `css/style.css` và liên kết bằng `<link rel="stylesheet" href="css/style.css">`.
 - Các bài có tương tác JavaScript tách riêng tại `js/script.js`.
 - Mọi tài nguyên ảnh đặt trong `images/` và tham chiếu bằng đường dẫn tương đối.
