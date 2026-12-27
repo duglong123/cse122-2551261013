@@ -33,6 +33,7 @@ Repository lưu trữ các bài tập thực hành môn **CSE122** (HTML5 cơ b�
 | [ex22](ex22/index.html) | Chuyển đổi giao diện Sáng / Tối với CSS Variables & JavaScript | Biến CSS cho hai giao diện, công tắc truy cập được, ghi nhớ lựa chọn bằng `localStorage` và mặc định theo giao diện hệ thống | `images/preview.png` |
 | [ex23](ex23/index.html) | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | Lưới ảnh CSS Grid 3 cột, phóng to ảnh khi rê chuột hoặc focus bàn phím, lớp phủ chú thích chuyển sắc và responsive | 6 ảnh danh thắng và `images/preview.png` |
 | [ex24](ex24/index.html) | Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) | CSS Grid 3 cột cho các gói dịch vụ, Flexbox căn đều chiều cao thẻ và nút, làm nổi bật gói Pro, responsive và dark mode | `images/preview.png` |
+| [ex25](ex25/index.html) | Trang du lịch với Navbar & Grid (Bootstrap 6) | Navbar dạng Drawer, khối Hero và lưới 3 thẻ điểm đến bằng hệ thống Grid, ảnh đồng chiều cao, responsive và dark mode | 3 ảnh điểm đến và `images/preview.png` |
 
 ## Cấu trúc thư mục
 
@@ -85,11 +86,16 @@ cse122-2551261013/
 │   ├── README.md
 │   ├── css/style.css
 │   └── images/ (6 ảnh danh thắng và preview.png)
-└── ex24/
+├── ex24/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/style.css
+│   └── images/preview.png
+└── ex25/
     ├── index.html
     ├── README.md
     ├── css/style.css
-    └── images/preview.png
+    └── images/ (3 ảnh điểm đến và preview.png)
 ```
 
 ## Cách xem bài làm
@@ -100,11 +106,11 @@ Các bài tập dùng HTML/CSS/JS tĩnh với đường dẫn tương đối, kh
    ```bash
    git clone https://github.com/duglong123/cse122-2551261013.git
    ```
-2. Chạy `npm start` (cần Python trong PATH), rồi mở `http://localhost:8000/ex24/` hoặc thư mục bài tập cần xem. Bạn cũng có thể mở trực tiếp `exNN/index.html` hoặc dùng tiện ích **Live Server**.
+2. Chạy `npm start` (cần Python trong PATH), rồi mở `http://localhost:8000/ex25/` hoặc thư mục bài tập cần xem. Bạn cũng có thể mở trực tiếp `exNN/index.html` hoặc dùng tiện ích **Live Server**.
 
 ## Quy chuẩn tổ chức bài làm
 
-- Mỗi bài nằm trong một thư mục `exNN` riêng biệt (`ex01`–`ex24` trong phạm vi README này).
+- Mỗi bài nằm trong một thư mục `exNN` riêng biệt (`ex01`–`ex25` trong phạm vi README này).
 - Toàn bộ CSS tách riêng tại `css/style.css` và liên kết bằng `<link rel="stylesheet" href="css/style.css">`.
 - Các bài có tương tác JavaScript tách riêng tại `js/script.js`.
 - Mọi tài nguyên ảnh đặt trong `images/` và tham chiếu bằng đường dẫn tương đối.
