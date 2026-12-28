@@ -38,6 +38,7 @@ Repository lưu trữ các bài tập thực hành môn **CSE122** (HTML5 cơ b�
 | [ex27](ex27/index.html) | Trang sản phẩm du lịch với Card, Modal & Accordion | Thẻ địa danh responsive bằng Bootstrap, hộp thoại gốc `<dialog>` cập nhật nội dung theo thẻ được chọn và FAQ dùng `<details>` | 3 ảnh địa danh và `images/preview.png` |
 | [ex28](ex28/index.html) | Trình chiếu ảnh Carousel & Tabs (Bootstrap 6) | Carousel ảnh du lịch, Nav Pills và Tab Content, accessibility với ARIA, responsive và dark mode | 3 ảnh danh thắng và `images/preview.png` |
 | [ex29](ex29/index.html) | Bảng dữ liệu sinh viên & Phân trang (Bootstrap 6) | Bảng điểm có huy hiệu trạng thái, phân trang tương tác 3 trang, bảng responsive và accessibility với ARIA | `images/preview.png` |
+| [ex30](ex30/index.html) | Bảng điều khiển quản trị Admin Dashboard (Bootstrap 6) | Dashboard với sidebar, KPI, thanh tiến độ và danh sách tiến độ theo chương; responsive và dark mode | `images/preview.png` |
 
 ## Cấu trúc thư mục
 
@@ -116,7 +117,12 @@ cse122-2551261013/
 │   ├── README.md
 │   ├── css/style.css
 │   └── images/ (3 ảnh danh thắng và preview.png)
-└── ex29/
+├── ex29/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/style.css
+│   └── images/preview.png
+└── ex30/
     ├── index.html
     ├── README.md
     ├── css/style.css
@@ -131,11 +137,11 @@ Các bài tập dùng HTML/CSS/JS tĩnh với đường dẫn tương đối, kh
    ```bash
    git clone https://github.com/duglong123/cse122-2551261013.git
    ```
-2. Chạy `npm start` (cần Python trong PATH), rồi mở `http://localhost:8000/ex29/` hoặc thư mục bài tập cần xem. Bạn cũng có thể mở trực tiếp `exNN/index.html` hoặc dùng tiện ích **Live Server**.
+2. Chạy `npm start` (cần Python trong PATH), rồi mở `http://localhost:8000/ex30/` hoặc thư mục bài tập cần xem. Bạn cũng có thể mở trực tiếp `exNN/index.html` hoặc dùng tiện ích **Live Server**.
 
 ## Quy chuẩn tổ chức bài làm
 
-- Mỗi bài nằm trong một thư mục `exNN` riêng biệt (`ex01`–`ex29` trong phạm vi README này).
+- Mỗi bài nằm trong một thư mục `exNN` riêng biệt (`ex01`–`ex30` trong phạm vi README này).
 - Toàn bộ CSS tách riêng tại `css/style.css` và liên kết bằng `<link rel="stylesheet" href="css/style.css">`.
 - Các bài có tương tác JavaScript tách riêng tại `js/script.js`.
 - Mọi tài nguyên ảnh đặt trong `images/` và tham chiếu bằng đường dẫn tương đối.
